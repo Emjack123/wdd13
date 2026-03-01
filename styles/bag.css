@@ -1,0 +1,7 @@
+.main nav ul a {
+    font-size: small;
+    text-decoration: none;
+}
+nav {
+ display: flex;
+}

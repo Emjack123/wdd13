@@ -8,7 +8,7 @@
 } 
 
 header nav {
-    background-color: #264653;
+    background-color: none;
     color: white;
     
     
@@ -186,7 +186,10 @@ figure img {
    border-radius: 4px; 
 }
    
-   
+  .cta-button-white:hover {
+   color: blue;
+  }
+ 
 .container {
    display: grid;
    grid-template-columns: 2fr 2fr 2fr;
@@ -201,9 +204,12 @@ figure img {
    width: fit-content;
    padding: 10px;
    
-   
-   
-}
+   }
+
+   .bend {
+      font-size: larger;
+      color:yellow;
+   }
    
 
 .radio-section  {
@@ -404,7 +410,7 @@ padding: 8px;
    width: 80px;
    height: auto;
    border-radius: 4px;
-   
+   border-style: inset;
    object-fit: cover;
 }
 
@@ -418,14 +424,14 @@ padding: 8px;
 
 
 .grid-table th, td {
-   border: 1px solid #ddd;
+   border:1px solid blue;
    padding: 8px;
    text-align: left;
    border-radius:3px ;
 }
 
 .grid-table th {
-   background-color: black;
+   background-color: rgb(43, 14, 14);
    color: white;
 }
    
